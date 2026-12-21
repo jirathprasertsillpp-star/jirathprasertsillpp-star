@@ -1,0 +1,114 @@
+<svg width="1200" height="620" viewBox="0 0 1200 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="584" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111C35"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#EAB308"/>
+    </linearGradient>
+    <style>
+      .t-title { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 19px; font-weight: 700; fill: #F8FAFC; }
+      .t-cat   { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; font-weight: 700; letter-spacing: 0.5px; }
+      .t-desc  { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 13px; fill: #CBD5E1; }
+      .t-stack { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; fill: #7DD3FC; }
+    </style>
+  </defs>
+
+  <!-- Row 1 Left: Valoo -->
+  <g transform="translate(8, 8)">
+    <rect width="584" height="140" rx="16" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2"/>
+    <rect x="0" y="20" width="3.5" height="100" rx="2" fill="#EAB308"/>
+    <text x="24" y="38" class="t-title">Valoo — Caregiver Marketplace</text>
+    <rect x="444" y="20" width="118" height="22" rx="11" fill="#EAB308" fill-opacity="0.16" stroke="#EAB308" stroke-opacity="0.45"/>
+    <text x="503" y="35" text-anchor="middle" class="t-cat" fill="#FDE047">MARKETPLACE</text>
+    <text x="24" y="68" class="t-desc">Two-sided platform with smart matching, real-time chat, payments,</text>
+    <text x="24" y="87" class="t-desc">identity verification, LINE OA integration, and staff backoffice.</text>
+    <text x="24" y="119" class="t-stack">Next.js  •  Fastify  •  PostgreSQL  •  Socket.IO  •  LINE OA</text>
+  </g>
+
+  <!-- Row 1 Right: BranchMint -->
+  <g transform="translate(608, 8)">
+    <rect width="584" height="140" rx="16" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2"/>
+    <rect x="0" y="20" width="3.5" height="100" rx="2" fill="#38BDF8"/>
+    <text x="24" y="38" class="t-title">BranchMint — Loyalty &amp; Ops</text>
+    <rect x="458" y="20" width="104" height="22" rx="11" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="510" y="35" text-anchor="middle" class="t-cat" fill="#7DD3FC">SAAS / PWA</text>
+    <text x="24" y="68" class="t-desc">Multi-branch loyalty &amp; operations platform featuring staff workflows,</text>
+    <text x="24" y="87" class="t-desc">inventory management, and real-time analytics dashboards.</text>
+    <text x="24" y="119" class="t-stack">React 19  •  tRPC  •  Express  •  Drizzle ORM  •  MySQL</text>
+  </g>
+
+  <!-- Row 2 Left: Kostio -->
+  <g transform="translate(8, 162)">
+    <rect width="584" height="140" rx="16" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2"/>
+    <rect x="0" y="20" width="3.5" height="100" rx="2" fill="#818CF8"/>
+    <text x="24" y="38" class="t-title">Kostio — Cost &amp; Operations</text>
+    <rect x="456" y="20" width="106" height="22" rx="11" fill="#818CF8" fill-opacity="0.16" stroke="#818CF8" stroke-opacity="0.45"/>
+    <text x="509" y="35" text-anchor="middle" class="t-cat" fill="#C7D2FE">MULTI-TENANT</text>
+    <text x="24" y="68" class="t-desc">Multi-tenant cost tracking, POS, and operations suite built for</text>
+    <text x="24" y="87" class="t-desc">scalable business workflows, role security, and payment billing.</text>
+    <text x="24" y="119" class="t-stack">Node.js  •  Express  •  PostgreSQL  •  JWT  •  Omise</text>
+  </g>
+
+  <!-- Row 2 Right: Autosoft -->
+  <g transform="translate(608, 162)">
+    <rect width="584" height="140" rx="16" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2"/>
+    <rect x="0" y="20" width="3.5" height="100" rx="2" fill="#34D399"/>
+    <text x="24" y="38" class="t-title">Autosoft — Enterprise AI</text>
+    <rect x="452" y="20" width="110" height="22" rx="11" fill="#34D399" fill-opacity="0.16" stroke="#34D399" stroke-opacity="0.45"/>
+    <text x="507" y="35" text-anchor="middle" class="t-cat" fill="#A7F3D0">ENTERPRISE AI</text>
+    <text x="24" y="68" class="t-desc">3-tier enterprise system with 11 AI-driven modules (HR, Finance, Sales,</text>
+    <text x="24" y="87" class="t-desc">Docs) powered by Google Gemini 1.5 Flash document automation.</text>
+    <text x="24" y="119" class="t-stack">Next.js  •  TypeScript  •  Supabase  •  Gemini 1.5</text>
+  </g>
+
+  <!-- Row 3 Left: Underdog Restaurant OS -->
+  <g transform="translate(8, 316)">
+    <rect width="584" height="140" rx="16" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2"/>
+    <rect x="0" y="20" width="3.5" height="100" rx="2" fill="#FB923C"/>
+    <text x="24" y="38" class="t-title">Underdog Restaurant OS</text>
+    <rect x="444" y="20" width="118" height="22" rx="11" fill="#FB923C" fill-opacity="0.16" stroke="#FB923C" stroke-opacity="0.45"/>
+    <text x="503" y="35" text-anchor="middle" class="t-cat" fill="#FED7AA">QR / POS WEB</text>
+    <text x="24" y="68" class="t-desc">End-to-end QR table ordering and kitchen/POS workflow built for</text>
+    <text x="24" y="87" class="t-desc">fast service, live order sync, and smooth restaurant operations.</text>
+    <text x="24" y="119" class="t-stack">Node.js 22  •  Express  •  Vite  •  Supabase  •  PostgreSQL</text>
+  </g>
+
+  <!-- Row 3 Right: ALEX CLUB POS -->
+  <g transform="translate(608, 316)">
+    <rect width="584" height="140" rx="16" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2"/>
+    <rect x="0" y="20" width="3.5" height="100" rx="2" fill="#F472B6"/>
+    <text x="24" y="38" class="t-title">ALEX CLUB POS</text>
+    <rect x="446" y="20" width="116" height="22" rx="11" fill="#F472B6" fill-opacity="0.16" stroke="#F472B6" stroke-opacity="0.45"/>
+    <text x="504" y="35" text-anchor="middle" class="t-cat" fill="#FBCFE8">OFFLINE-FIRST</text>
+    <text x="24" y="68" class="t-desc">Offline-first desktop nightclub POS system optimized for high-speed</text>
+    <text x="24" y="87" class="t-desc">counter checkout, local resilience, and reliable table billing.</text>
+    <text x="24" y="119" class="t-stack">Preact  •  Vite  •  Express  •  PostgreSQL  •  Electron</text>
+  </g>
+
+  <!-- Row 4 Left: LINE AI Expense Tracker -->
+  <g transform="translate(8, 470)">
+    <rect width="584" height="140" rx="16" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2"/>
+    <rect x="0" y="20" width="3.5" height="100" rx="2" fill="#22C55E"/>
+    <text x="24" y="38" class="t-title">LINE AI Expense Tracker</text>
+    <rect x="452" y="20" width="110" height="22" rx="11" fill="#22C55E" fill-opacity="0.16" stroke="#22C55E" stroke-opacity="0.45"/>
+    <text x="507" y="35" text-anchor="middle" class="t-cat" fill="#BBF7D0">AUTOMATION</text>
+    <text x="24" y="68" class="t-desc">Conversational LINE assistant reading payment slips with AI and</text>
+    <text x="24" y="87" class="t-desc">logging categorized entries into Google Sheets in real time.</text>
+    <text x="24" y="119" class="t-stack">Make  •  LINE Messaging API  •  Gemini  •  Google Sheets</text>
+  </g>
+
+  <!-- Row 4 Right: Fullstack Monorepo Starter (Public) -->
+  <g transform="translate(608, 470)">
+    <rect width="584" height="140" rx="16" fill="url(#cardBg)" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.4"/>
+    <rect x="0" y="20" width="3.5" height="100" rx="2" fill="url(#accentBar)"/>
+    <text x="24" y="38" class="t-title">Fullstack Monorepo Starter ↗</text>
+    <rect x="450" y="20" width="112" height="22" rx="11" fill="#0EA5E9" fill-opacity="0.2" stroke="#38BDF8" stroke-opacity="0.6"/>
+    <text x="506" y="35" text-anchor="middle" class="t-cat" fill="#BAE6FD">PUBLIC REPO</text>
+    <text x="24" y="68" class="t-desc">Open starter architecture separating web, API, realtime, worker, and</text>
+    <text x="24" y="87" class="t-desc">shared Zod contracts with Docker PostgreSQL setup ready to run.</text>
+    <text x="24" y="119" class="t-stack">Next.js  •  Fastify  •  PostgreSQL  •  Socket.IO  •  Turborepo</text>
+  </g>
+</svg>

@@ -12,11 +12,14 @@
   <a href="https://pauljirath-portfolio-fullstackdev.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Live%20Site-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
+  <a href="https://pauljirath-portfolio-fullstackdev.vercel.app/Jirath-Prasertsillp-CV.pdf">
+    <img src="https://img.shields.io/badge/Resume_/_CV-Download%20PDF-EAB308?style=for-the-badge&logo=adobeacrobatreader&logoColor=0B1120" alt="Download CV"/>
+  </a>
   <a href="mailto:Jirath.Prasertsillpp@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Jirath.Prasertsillpp%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://line.me/ti/p/V9end62QZP">
-    <img src="https://img.shields.io/badge/LINE-Let's%20Chat-00C300?style=for-the-badge&logo=line&logoColor=white" alt="LINE"/>
+    <img src="https://img.shields.io/badge/LINE-Connect-00C300?style=for-the-badge&logo=line&logoColor=white" alt="LINE"/>
   </a>
   <a href="https://www.instagram.com/3aintumbrapaul">
     <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
@@ -89,20 +92,13 @@ I build web applications **end-to-end** — from mobile-first interfaces down to
 
 ### Selected Work & Case Studies
 
-> More details, architecture notes, and interactive previews are on my **[Portfolio](https://pauljirath-portfolio-fullstackdev.vercel.app)**.
+<a href="https://github.com/jirathprasertsillpp-star/fullstack-monorepo-starter">
+  <img src="./assets/projects-showcase.svg" width="100%" alt="Selected Projects Showcase" />
+</a>
 
-| Project | What It Solves | Role & Stack |
-|---|---|---|
-| **Valoo** *(Marketplace)* | Two-sided caregiver marketplace in Thailand with matching, real-time chat, payments, verification, LINE OA, and staff backoffice. | Full-Stack Developer · `Next.js` `Fastify` `PostgreSQL` `Socket.IO` `LINE OA` |
-| **BranchMint** *(SaaS / PWA)* | Loyalty and multi-branch operations platform with staff workflows, inventory, and analytics. | Full-Stack Developer · `React 19` `tRPC` `Express` `Drizzle` `MySQL` |
-| **Kostio** *(Multi-Tenant SaaS)* | Cost tracking, POS, and operations platform designed for multi-tenant businesses. | Full-Stack & System Designer · `Node.js` `Express` `PostgreSQL` `JWT` `Omise` |
-| **Autosoft** *(Enterprise AI)* | 3-tier enterprise prototype with 11 AI-driven modules (HR, Finance, Sales, Docs) powered by Gemini. | Full-Stack Developer (Co-op) · `Next.js` `TypeScript` `Supabase` `Gemini 1.5` |
-| **Underdog Restaurant OS** | QR table ordering and POS workflow for restaurant operations. | Full-Stack Developer · `Node.js 22` `Express` `Vite` `Supabase` `PostgreSQL` |
-| **ALEX CLUB POS** | Offline-first desktop nightclub POS system with fast order & checkout flows. | Full-Stack Developer · `Preact` `Vite` `Express` `PostgreSQL` `Electron` |
-| **LINE AI Expense Tracker** | Conversational LINE assistant that reads payment slips with AI and logs expenses to Google Sheets in real time. | Automation Engineer · `Make` `LINE Messaging API` `Gemini` `Google Sheets` |
-| **Pilot Study — AI Companion** | Research platform pairing a LINE LIFF AI companion with structured data collection. | Full-Stack & Admin · `FastAPI` `Supabase` `LIFF` `LINE API` |
-
-*(Some client & company projects are private repositories; case studies are available on my portfolio.)*
+<div align="center">
+  <sub>Explore the public starter repo: <a href="https://github.com/jirathprasertsillpp-star/fullstack-monorepo-starter"><strong>fullstack-monorepo-starter</strong></a> · Full interactive case studies on <a href="https://pauljirath-portfolio-fullstackdev.vercel.app"><strong>Portfolio</strong></a></sub>
+</div>
 
 ---
 
@@ -114,8 +110,6 @@ I build web applications **end-to-end** — from mobile-first interfaces down to
   Led development of *Autosoft*, an Enterprise AI Management System integrating Google Gemini across 11 business modules (HR, Finance, Sales, Analytics).
 - **B.Sc. in Information Technology** — *Sripatum University* (`2022 – 2026`)
 
----
-
 ### Certifications
 
 - **HCIA-IoT V3.0 Course** — *Huawei ICT Academy* (`Sep 2025`)
@@ -124,7 +118,7 @@ I build web applications **end-to-end** — from mobile-first interfaces down to
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-### GitHub Overview
+### GitHub Overview & Activity
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=jirathprasertsillpp-star&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=EAB308&text_color=CBD5E1&include_all_commits=true" alt="Jirath's GitHub Stats"/>
@@ -135,11 +129,24 @@ I build web applications **end-to-end** — from mobile-first interfaces down to
   <img src="https://streak-stats.demolab.com?user=jirathprasertsillpp-star&theme=tokyonight&hide_border=true&background=0B1120&stroke=334155&ring=38BDF8&fire=EAB308&currStreakLabel=38BDF8" alt="GitHub Streak"/>
 </div>
 
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jirathprasertsillpp-star&bg_color=0B1120&color=38BDF8&line=EAB308&point=F8FAFC&area=true&area_color=38BDF8&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Activity Graph"/>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jirathprasertsillpp-star/jirathprasertsillpp-star/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jirathprasertsillpp-star/jirathprasertsillpp-star/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/jirathprasertsillpp-star/jirathprasertsillpp-star/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
+
 ---
 
 ### Let's Connect
 
 - 🌍 **Portfolio:** [pauljirath-portfolio-fullstackdev.vercel.app](https://pauljirath-portfolio-fullstackdev.vercel.app)
+- 📄 **Resume / CV:** [Download PDF](https://pauljirath-portfolio-fullstackdev.vercel.app/Jirath-Prasertsillp-CV.pdf)
 - ✉️ **Email:** [Jirath.Prasertsillpp@gmail.com](mailto:Jirath.Prasertsillpp@gmail.com)
 - 💬 **LINE:** [Add me on LINE](https://line.me/ti/p/V9end62QZP)
 - 📱 **Socials:** [Facebook](https://www.facebook.com/jirath.prasertsillp.2025) · [Instagram](https://www.instagram.com/3aintumbrapaul) · [TikTok](https://www.tiktok.com/@paulljirathh)
