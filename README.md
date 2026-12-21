@@ -104,6 +104,8 @@ I build web applications **end-to-end** — from mobile-first interfaces down to
 
 ### Experience & Education
 
+- **Full Stack Developer — Valoo Platform** — *ICHI NI SAN CO., LTD. (iCHi Baby Center)* (`Oct 2026 – Dec 2026`)  
+  Built, stabilized, and shipped a two-sided caregiver marketplace across Family, Caregiver, and Staff Admin apps (64+ Next.js routes, 312 APIs, 155 RBAC admin routes, 67 PostgreSQL migrations, 814/814 passing tests, Socket.IO chat, LINE OA/LIFF, Beam payments, QuickGuide tours, and TH/EN i18n).
 - **Senior Full Stack Developer (Contract)** — *EDENS HARVEST CO., LTD.* (`Apr 2026 – Jun 2026`)  
   Architected and maintained production web apps across frontend, backend APIs, PostgreSQL/MySQL, LINE OA/LIFF, OCR pipelines, workflow automation (`n8n` / `Make`), Docker/Nginx/Cloudflare, and RBAC security.
 - **Full Stack Developer (Co-op)** — *Teloneer Co., Ltd.* (`2025 – 2026`)  
