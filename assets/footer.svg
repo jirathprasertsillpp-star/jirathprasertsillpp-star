@@ -1,0 +1,29 @@
+<svg width="1200" height="120" viewBox="0 0 1200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="w1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#EAB308" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#111C38"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <path fill="url(#w1)" d="M0,48 C200,90 400,10 600,52 C800,94 1000,16 1200,48 L1200,120 L0,120 Z">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0,48 C200,90 400,10 600,52 C800,94 1000,16 1200,48 L1200,120 L0,120 Z;
+                M0,62 C220,18 420,96 620,44 C820,6 1020,84 1200,62 L1200,120 L0,120 Z;
+                M0,48 C200,90 400,10 600,52 C800,94 1000,16 1200,48 L1200,120 L0,120 Z"/>
+    </path>
+    <path fill="url(#w2)" d="M0,66 C240,30 480,98 720,60 C960,24 1100,82 1200,66 L1200,120 L0,120 Z">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0,66 C240,30 480,98 720,60 C960,24 1100,82 1200,66 L1200,120 L0,120 Z;
+                M0,54 C200,96 440,28 680,72 C920,100 1080,36 1200,54 L1200,120 L0,120 Z;
+                M0,66 C240,30 480,98 720,60 C960,24 1100,82 1200,66 L1200,120 L0,120 Z"/>
+    </path>
+  </g>
+  <text x="600" y="96" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="0.6">Thanks for stopping by  ·  Let's build something meaningful together</text>
+</svg>

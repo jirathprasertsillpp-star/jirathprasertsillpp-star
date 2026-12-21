@@ -4,6 +4,12 @@
   <br/>
 
   <a href="https://pauljirath-portfolio-fullstackdev.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Building+production+web+apps+end-to-end;Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL;LINE+OA+%2F+LIFF+%E2%80%A2+AI+%26+Workflow+Automation" alt="Typing animation"/>
+  </a>
+
+  <br/>
+
+  <a href="https://pauljirath-portfolio-fullstackdev.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Live%20Site-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="mailto:Jirath.Prasertsillpp@gmail.com">
@@ -39,7 +45,7 @@ I build web applications **end-to-end** — from mobile-first interfaces down to
 ช่วงที่ผ่านมาเน้นระบบระดับองค์กร, แพลตฟอร์มเชื่อม LINE OA / LIFF, ระบบ POS และเวิร์กโฟลว์อัตโนมัติที่ผสาน AI (Gemini / OpenAI) ครับ
 </details>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ### Tech Stack
 
@@ -79,7 +85,7 @@ I build web applications **end-to-end** — from mobile-first interfaces down to
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ### Selected Work & Case Studies
 
@@ -116,7 +122,7 @@ I build web applications **end-to-end** — from mobile-first interfaces down to
 - **EndNote with Microsoft Word** — *KUMOOC · Kasetsart University* (`Aug 2025`)
 - **ChatGPT Professional** — *101 Blockchains* (`Oct 2024`)
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ### GitHub Overview
 
@@ -141,3 +147,7 @@ I build web applications **end-to-end** — from mobile-first interfaces down to
 <div align="center">
   <sub>Have a product idea or looking for a Full-Stack Developer? Always happy to connect and build something great.</sub>
 </div>
+
+<br/>
+
+<img src="./assets/footer.svg" width="100%" alt="Footer wave" />

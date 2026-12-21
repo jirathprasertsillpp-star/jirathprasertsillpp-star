@@ -1,68 +1,136 @@
-<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1200" height="310" viewBox="0 0 1200 310" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B1120"/>
-      <stop offset="52%" stop-color="#111B33"/>
-      <stop offset="100%" stop-color="#0F172A"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070C18"/>
+      <stop offset="50%" stop-color="#0F1830"/>
+      <stop offset="100%" stop-color="#0B1224"/>
     </linearGradient>
-    <radialGradient id="glow1" cx="0.82" cy="0.22" r="0.55">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+    <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2" cx="0.16" cy="0.88" r="0.5">
-      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#EAB308" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#EAB308" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <radialGradient id="glow3" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#38BDF8"/>
       <stop offset="50%" stop-color="#EAB308"/>
       <stop offset="100%" stop-color="#818CF8"/>
     </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#EAB308" stop-opacity="0"/>
+    </linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.065" stroke-width="1"/>
     </pattern>
+    <clipPath id="cardClip">
+      <rect width="1200" height="310" rx="20"/>
+    </clipPath>
+    <style>
+      .float-card { animation: floatCard 6s ease-in-out infinite; }
+      @keyframes floatCard {
+        0%, 100% { transform: translate(786px, 58px); }
+        50% { transform: translate(786px, 50px); }
+      }
+      .fade-1 { opacity: 0; animation: fadeUp 0.8s ease forwards 0.1s; }
+      .fade-2 { opacity: 0; animation: fadeUp 0.8s ease forwards 0.3s; }
+      .fade-3 { opacity: 0; animation: fadeUp 0.8s ease forwards 0.5s; }
+      .fade-4 { opacity: 0; animation: fadeUp 0.8s ease forwards 0.7s; }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .blink { animation: blink 1.05s steps(1) infinite; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+    </style>
   </defs>
 
-  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="20" fill="url(#grid)"/>
-  <rect width="1200" height="300" rx="20" fill="url(#glow1)"/>
-  <rect width="1200" height="300" rx="20" fill="url(#glow2)"/>
-  <rect x="1" y="1" width="1198" height="298" rx="19" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5"/>
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="310" fill="url(#bg)"/>
+    <rect width="1200" height="310" fill="url(#grid)"/>
 
-  <!-- Subtle top accent bar -->
-  <rect x="56" y="0" width="220" height="3" rx="1.5" fill="url(#accent)"/>
-
-  <!-- Decorative code card on the right -->
-  <g transform="translate(790, 56)">
-    <rect width="350" height="188" rx="14" fill="#0F172A" fill-opacity="0.82" stroke="#334155" stroke-width="1.2"/>
-    <circle cx="22" cy="22" r="5" fill="#F87171"/>
-    <circle cx="40" cy="22" r="5" fill="#FBBF24"/>
-    <circle cx="58" cy="22" r="5" fill="#34D399"/>
-    <text x="80" y="26" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">developer.config.ts</text>
-    <line x1="0" y1="40" x2="350" y2="40" stroke="#1E293B" stroke-width="1"/>
-    <text x="20" y="68" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5"><tspan fill="#C084FC">export const</tspan> <tspan fill="#E2E8F0">dev</tspan> = {</text>
-    <text x="36" y="92" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">role: <tspan fill="#7DD3FC">'Full-Stack Engineer'</tspan>,</text>
-    <text x="36" y="116" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">focus: [<tspan fill="#FDE047">'Next.js'</tspan>, <tspan fill="#FDE047">'APIs'</tspan>, <tspan fill="#FDE047">'AI'</tspan>],</text>
-    <text x="36" y="140" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">base: <tspan fill="#86EFAC">'Bangkok, TH'</tspan>,</text>
-    <text x="36" y="164" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">status: <tspan fill="#34D399">'Open to Work'</tspan></text>
-    <text x="20" y="180" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">};</text>
-  </g>
-
-  <!-- Availability pill -->
-  <g transform="translate(60, 56)">
-    <rect width="186" height="30" rx="15" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.45"/>
-    <circle cx="18" cy="15" r="4.5" fill="#34D399">
-      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    <!-- Drifting ambient glow orbs -->
+    <circle cx="960" cy="70" r="290" fill="url(#glow1)">
+      <animate attributeName="cx" values="960;880;960" dur="11s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="70;120;70" dur="11s" repeatCount="indefinite"/>
     </circle>
-    <text x="32" y="19.5" fill="#A7F3D0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4">OPEN TO OPPORTUNITIES</text>
+    <circle cx="180" cy="270" r="260" fill="url(#glow2)">
+      <animate attributeName="cx" values="180;280;180" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="270;210;270" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="620" cy="260" r="220" fill="url(#glow3)">
+      <animate attributeName="cx" values="620;540;620" dur="16s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Subtle shooting sparkles -->
+    <circle cx="120" cy="80" r="2" fill="#7DD3FC" opacity="0.6">
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="690" cy="48" r="1.8" fill="#FDE047" opacity="0.5">
+      <animate attributeName="opacity" values="0.1;0.9;0.1" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="740" cy="230" r="2.2" fill="#A5B4FC" opacity="0.5">
+      <animate attributeName="opacity" values="0.15;0.85;0.15" dur="3.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="480" cy="265" r="1.6" fill="#38BDF8" opacity="0.5">
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="5.1s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Animated top shimmer beam -->
+    <rect x="0" y="0" width="1200" height="3" fill="#1E293B"/>
+    <rect x="-320" y="0" width="320" height="3.5" fill="url(#beam)">
+      <animate attributeName="x" values="-320;1200" dur="4.8s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Floating border-gleam bottom line -->
+    <rect x="1200" y="307" width="260" height="3" fill="url(#beam)">
+      <animate attributeName="x" values="1200;-260" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Floating code card on the right -->
+    <g class="float-card" transform="translate(786, 58)">
+      <rect width="356" height="194" rx="14" fill="#0B1120" fill-opacity="0.88" stroke="#334155" stroke-width="1.2"/>
+      <circle cx="22" cy="22" r="5" fill="#F87171"/>
+      <circle cx="40" cy="22" r="5" fill="#FBBF24"/>
+      <circle cx="58" cy="22" r="5" fill="#34D399"/>
+      <text x="80" y="26" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">developer.config.ts</text>
+      <line x1="0" y1="40" x2="356" y2="40" stroke="#1E293B" stroke-width="1"/>
+      <text x="20" y="68" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5"><tspan fill="#C084FC">export const</tspan> <tspan fill="#E2E8F0">dev</tspan> = {</text>
+      <text x="36" y="93" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">role: <tspan fill="#7DD3FC">'Full-Stack Engineer'</tspan>,</text>
+      <text x="36" y="118" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">focus: [<tspan fill="#FDE047">'Next.js'</tspan>, <tspan fill="#FDE047">'APIs'</tspan>, <tspan fill="#FDE047">'AI'</tspan>],</text>
+      <text x="36" y="143" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">base: <tspan fill="#86EFAC">'Bangkok, TH'</tspan>,</text>
+      <text x="36" y="168" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">status: <tspan fill="#34D399">'Open to Work'</tspan><tspan class="blink" fill="#38BDF8">_</tspan></text>
+      <text x="20" y="185" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">};</text>
+    </g>
+
+    <!-- Availability pill with radar pulse ring -->
+    <g class="fade-1" transform="translate(60, 54)">
+      <rect width="194" height="30" rx="15" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.45"/>
+      <circle cx="19" cy="15" r="4.5" fill="#34D399"/>
+      <circle cx="19" cy="15" r="4.5" fill="none" stroke="#34D399" stroke-width="1.6">
+        <animate attributeName="r" values="4.5;11;4.5" dur="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.85;0;0.85" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="34" y="19.5" fill="#A7F3D0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" letter-spacing="0.5">OPEN TO OPPORTUNITIES</text>
+    </g>
+
+    <!-- Main Title -->
+    <text class="fade-2" x="60" y="144" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="48" font-weight="800" letter-spacing="-0.8">Jirath Prasertsillp</text>
+    <text class="fade-3" x="60" y="185" fill="url(#accent)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700">Full-Stack Developer  ·  AI &amp; Automation Builder</text>
+    <text class="fade-4" x="60" y="222" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5">Building end-to-end web products — from thoughtful interfaces to production APIs,</text>
+    <text class="fade-4" x="60" y="244" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5">databases, LINE OA ecosystems, and AI-assisted workflows.</text>
+    <text class="fade-4" x="60" y="278" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">BANGKOK, THAILAND  ·  THAI / ENGLISH  ·  B.SC. IT, SRIPATUM UNIVERSITY '26</text>
   </g>
 
-  <!-- Main Title -->
-  <text x="60" y="144" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="48" font-weight="800" letter-spacing="-0.8">Jirath Prasertsillp</text>
-  <text x="60" y="184" fill="url(#accent)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700">Full-Stack Developer  ·  AI &amp; Automation Builder</text>
-  <text x="60" y="220" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="400">Building end-to-end web products — from thoughtful interfaces to production APIs,</text>
-  <text x="60" y="242" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15.5" font-weight="400">databases, LINE OA ecosystems, and AI-assisted workflows.</text>
-
-  <!-- Subtle bottom rule -->
-  <text x="60" y="274" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">BANGKOK, THAILAND  ·  THAI / ENGLISH  ·  B.SC. IT, SRIPATUM UNIVERSITY '26</text>
+  <rect x="1" y="1" width="1198" height="308" rx="19" stroke="#334155" stroke-opacity="0.7" stroke-width="1.5"/>
 </svg>
